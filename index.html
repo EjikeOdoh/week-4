@@ -5,10 +5,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejike's Website</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        img {
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .picture {
+            background-color: red;
+            display: flex;
+        }
+
+        .picture>div {
+            flex: 2;
+        }
+
+        .picture>a {
+            font-size: 32px;
+            color: white;
+            flex: 1;
+        }
+
+        .picture>p {
+            background-color: brown;
+            color: white;
+            font-size: 20px;
+            flex: 1;
+        }
+    </style>
 </head>
 
 <body class="">
-    <img src="assets/my_photo.jpeg" />
+    <!-- My picture -->
+    <div class="picture">
+        <div>
+            <img src="assets/my_photo.jpeg" />
+        </div>
+        <a href="">Hello class</a>
+        <p id="paragraph" class="text">This is a paragraph</p>
+    </div>
 
     <!-- About me section -->
     <section>
@@ -16,7 +58,8 @@
         <p>Hello, my name is Ejike.</p>
         <p>I am a tech instructor and curriculum developer with a passion for teaching young people how to build with
             technology.</p>
-        <p>I currently work as the Head Instructor at a foundation where I train students in programming, robotics, and problem-solving. I enjoy breaking down complex topics into simple steps that beginners can understand.</p>
+        <p>I currently work as the Head Instructor at a foundation where I train students in programming, robotics, and
+            problem-solving. I enjoy breaking down complex topics into simple steps that beginners can understand.</p>
     </section>
 
     <!-- What I do section  -->
