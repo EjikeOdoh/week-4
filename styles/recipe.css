@@ -106,13 +106,27 @@ ul {
 
 .section {
     border-bottom: 2px solid var(--stone-150);
-    padding-bottom: 20px;
+    padding-bottom: 30px;
 }
 
 
 /* Mobile styles */
 @media screen and (max-width: 500px) {
     body {
-        background-color: red;
+        padding: 0;
+    }
+
+    .card {
+        width: 100%;
+        border-radius: 0;
+        padding: 0;
+    }
+
+    .picture {
+        border-radius: 0;
+    }
+
+    .section, .main {
+        margin: 30px;
     }
 }
